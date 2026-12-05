@@ -1,0 +1,11 @@
+{
+  "name": "Nripendu Sharma",
+  "short_name": "Nripendu",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "background_color": "#fffafa",
+  "theme_color": "#fffafa",
+  "display": "browser"
+}
